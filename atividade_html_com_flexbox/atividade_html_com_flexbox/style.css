@@ -1,0 +1,121 @@
+:root{
+    --body1:#20352a;
+    --body2:#f8f7f2;
+    --menu:#526057;
+    --button1:#2f6547;
+    --button2:white;
+    --hero:#5c896d;
+    --text:#dfe8df;
+    --span:#637369;
+    --footer:#7b857f;
+    --description:#69756e;
+    --card1:#6c9479;    
+    --card2:#69756e;
+    --card3:#2f6547;    
+}
+
+
+*{
+    color-scheme:var(--body2);
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.logo {
+ font-weight: bold;
+}
+
+.logo span{
+    font-weight: lighter;
+}
+
+
+.description{
+    color: var(--description);
+    flex-wrap: wrap-reverse;
+}
+
+.menu{
+   padding: 10px;
+   text-decoration: none;
+    color: #45574f;
+}
+
+.button{
+    text-decoration: none;
+    color: var(--button2);
+   
+   background-color: var(--button1);
+   padding: 12px;
+   
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+
+.tag{
+    color: var(--hero);
+   font-weight: bold ;
+}
+
+
+.hero{
+    display: flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+}
+
+.hero-text{
+    width: 420px;
+    align-content: center;
+}
+.hero-text h1 {
+    color: var(--body1);
+    justify-content: center;
+    margin-bottom:18px;
+}
+
+.tag{
+   font-size: 9px;
+   font-weight: 800;
+}
+.hero-text span {
+    color: var(--hero);
+}
+
+.hero-image{
+    display: flex;
+    width: 30%;
+}
+
+.hero-buttons{
+ margin-top: 20px;
+}
+
+.link-button{
+    text-decoration: none;
+    color:var(--button1);
+}
+
+.experiences{
+    margin-top: 72px;
+    padding-bottom: 67px;
+    padding: 10px;
+     display: flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+}
+
+
+
+
+
+
